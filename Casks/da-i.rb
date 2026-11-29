@@ -1,6 +1,6 @@
 cask "da-i" do
-  version "3.1"
-  sha256 "e1504467c19cef5d6753e6023a5b7e2007062973126176017cb11e130b6375c1"
+  version "3.2"
+  sha256 "85883f67534157308d29069f72b8e3f8bb7ff4f01a82c17012de9d3e10c67a9b"
 
   url "https://github.com/abaicus/da-i/releases/download/v#{version}/Da-i-#{version}.dmg"
   name "Dă-i"
